@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-03T04:12:03.745601+00:00",
+  "updated_at": "2026-12-04T05:34:35.462655+00:00",
   "entries": [
+    {
+      "headline": "OpenAI\u2019s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+      "timestamp": "2026-12-04T05:34:35.462655+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "timestamp": "2026-12-04T05:34:35.462655+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+      "timestamp": "2026-12-04T05:34:35.462655+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "timestamp": "2026-12-04T05:34:35.462655+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "timestamp": "2026-12-04T05:34:35.462655+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "timestamp": "2026-12-04T05:34:35.462655+00:00",
+      "format": "long"
+    },
     {
       "headline": "China & Taiwan Update, December 1, 2026",
       "timestamp": "2026-12-03T04:12:03.745601+00:00",
@@ -570,16 +600,6 @@
       "headline": "Trump Putin and Xi plan historic joint meeting in China APEC",
       "timestamp": "2026-11-15T05:00:00+00:00",
       "format": "long"
-    },
-    {
-      "headline": "Microsoft deeply sorry for global outage cloud disruption",
-      "timestamp": "2026-11-14T10:00:00+00:00",
-      "format": "short"
-    },
-    {
-      "headline": "Ukraine military Starlink disrupted drone power plant",
-      "timestamp": "2026-11-14T08:00:00+00:00",
-      "format": "short"
     }
   ]
 }
