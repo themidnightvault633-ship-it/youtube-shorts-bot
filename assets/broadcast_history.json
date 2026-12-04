@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-04T14:05:57.388851+00:00",
+  "updated_at": "2026-12-04T22:11:02.709048+00:00",
   "entries": [
+    {
+      "headline": "Estonia's Foreign Minister Warns Moscow of \u2018Serious Consequences\u2019 Over Possible Attack on NATO",
+      "timestamp": "2026-12-04T22:11:02.709048+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "A Year After Bondi, 16 New Shluchim Couples to Carry the Kedoshim\u2019s Light",
+      "timestamp": "2026-12-04T22:11:02.709048+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
+      "timestamp": "2026-12-04T22:11:02.709048+00:00",
+      "format": "long"
+    },
     {
       "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
       "timestamp": "2026-12-04T14:05:57.388851+00:00",
@@ -585,21 +600,6 @@
       "headline": "Trump Officials Clashed Over Megaspeed, Firm at Heart of Nvidia Affair",
       "timestamp": "2026-11-15T21:07:52.267525+00:00",
       "format": "long"
-    },
-    {
-      "headline": "Nvidia scandal: US treasury chief blames Lutnick\u2019s commerce department over alleged lack of action",
-      "timestamp": "2026-11-15T21:07:52.267525+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Lewis Hamilton visits Egypt\u2019s Rafah crossing and Gaza aid facilities",
-      "timestamp": "2026-11-15T21:07:52.267525+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Iran's navy says three tankers on fire after hitting mines in Hormuz",
-      "timestamp": "2026-11-15T15:00:20.584732+00:00",
-      "format": "short"
     }
   ]
 }
