@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-04T22:11:02.709048+00:00",
+  "updated_at": "2026-12-05T03:47:19.334245+00:00",
   "entries": [
+    {
+      "headline": "Trump says it's up to Poland whether to shoot down Russian missiles",
+      "timestamp": "2026-12-05T03:47:19.334245+00:00",
+      "format": "short"
+    },
     {
       "headline": "Estonia's Foreign Minister Warns Moscow of \u2018Serious Consequences\u2019 Over Possible Attack on NATO",
       "timestamp": "2026-12-04T22:11:02.709048+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Bessent calls for \u2018dramatic shakeup\u2019 at Nvidia, urges outside CEO",
-      "timestamp": "2026-11-15T21:07:52.267525+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Trump Officials Clashed Over Megaspeed, Firm at Heart of Nvidia Affair",
       "timestamp": "2026-11-15T21:07:52.267525+00:00",
       "format": "long"
     }
