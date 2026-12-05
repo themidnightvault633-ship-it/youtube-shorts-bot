@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-05T13:15:02.907580+00:00",
+  "updated_at": "2026-12-05T21:27:36.864854+00:00",
   "entries": [
+    {
+      "headline": "Rubio Throws Kushner Under the Bus With Humiliating Admission",
+      "timestamp": "2026-12-05T21:27:36.864854+00:00",
+      "format": "short"
+    },
     {
       "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth",
       "timestamp": "2026-12-05T13:15:02.907580+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "After Yemen setback, Saudi Arabia replaces military commander",
-      "timestamp": "2026-11-16T18:22:21.790974+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Airstrikes on Iran Missile Sites May Shed Light on Justification for Dams",
       "timestamp": "2026-11-16T18:22:21.790974+00:00",
       "format": "long"
     }
