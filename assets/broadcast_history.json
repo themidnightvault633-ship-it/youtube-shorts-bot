@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-06T02:42:47.890647+00:00",
+  "updated_at": "2026-12-06T11:36:42.081851+00:00",
   "entries": [
+    {
+      "headline": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+      "timestamp": "2026-12-06T11:36:42.081851+00:00",
+      "format": "short"
+    },
     {
       "headline": "How Google Maps is failing Palestinians",
       "timestamp": "2026-12-06T02:42:47.890647+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Jensen Huang\u2019s Resignation From Nvidia Worries the A.I. Start",
-      "timestamp": "2026-11-16T18:22:21.790974+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "\u2018Standing on one leg\u2019: IMF chief warns about global economy as AI circular financing hits $1 trillion",
       "timestamp": "2026-11-16T18:22:21.790974+00:00",
       "format": "long"
     }
