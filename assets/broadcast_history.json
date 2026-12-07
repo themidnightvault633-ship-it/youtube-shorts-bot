@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-06T20:17:03.121151+00:00",
+  "updated_at": "2026-12-07T02:01:48.743443+00:00",
   "entries": [
+    {
+      "headline": "France to slash Russian tourist visas by half in 2027",
+      "timestamp": "2026-12-07T02:01:48.743443+00:00",
+      "format": "short"
+    },
     {
       "headline": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
       "timestamp": "2026-12-06T20:17:03.121151+00:00",
@@ -595,11 +600,6 @@
       "headline": "19 Killed in Military Transport Plane Crash in Siberia",
       "timestamp": "2026-11-18T10:35:08.943803+00:00",
       "format": "short"
-    },
-    {
-      "headline": "Russian strikes hit two bridges in Kyiv, cause water, power cuts, mayor says",
-      "timestamp": "2026-11-18T02:19:14.614631+00:00",
-      "format": "long"
     }
   ]
 }
