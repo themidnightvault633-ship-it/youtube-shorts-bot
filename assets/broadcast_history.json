@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-07T02:01:48.743443+00:00",
+  "updated_at": "2026-12-07T11:26:33.510073+00:00",
   "entries": [
+    {
+      "headline": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+      "timestamp": "2026-12-07T11:26:33.510073+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "timestamp": "2026-12-07T11:26:33.510073+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
+      "timestamp": "2026-12-07T11:26:33.510073+00:00",
+      "format": "long"
+    },
     {
       "headline": "France to slash Russian tourist visas by half in 2027",
       "timestamp": "2026-12-07T02:01:48.743443+00:00",
@@ -585,21 +600,6 @@
       "headline": "Putin Arrives in Asia With a Show of Force: Nuclear Bombers",
       "timestamp": "2026-11-18T19:28:02.543340+00:00",
       "format": "long"
-    },
-    {
-      "headline": "Russian military aircraft deployment sends potent message to Asia",
-      "timestamp": "2026-11-18T19:28:02.543340+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Iran attacks US air base in Kuwait",
-      "timestamp": "2026-11-18T19:28:02.543340+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "19 Killed in Military Transport Plane Crash in Siberia",
-      "timestamp": "2026-11-18T10:35:08.943803+00:00",
-      "format": "short"
     }
   ]
 }
