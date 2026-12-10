@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-09T23:15:44.740187+00:00",
+  "updated_at": "2026-12-10T11:32:46.866291+00:00",
   "entries": [
+    {
+      "headline": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+      "timestamp": "2026-12-10T11:32:46.866291+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Supreme Court wrestles with Trump\u2019s 3rd-country deportations",
+      "timestamp": "2026-12-10T11:32:46.866291+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Behind World War II\u2019s Big Code-Breaking Secret, Hidden Polish Hands",
+      "timestamp": "2026-12-10T11:32:46.866291+00:00",
+      "format": "long"
+    },
     {
       "headline": "China displays swarm and strike drones at air show as rivals assess capabilities",
       "timestamp": "2026-12-09T23:15:44.740187+00:00",
@@ -585,21 +600,6 @@
       "headline": "Trump threatens \u2018tremendous penalties\u2019 on US tech firms that build datacenters abroad",
       "timestamp": "2026-11-20T23:51:15.481514+00:00",
       "format": "short"
-    },
-    {
-      "headline": "Xi\u2019s greatest power is what he chooses not to do",
-      "timestamp": "2026-11-20T17:47:19.036594+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "G.T.A. VI Is a Monumental Human Achievement",
-      "timestamp": "2026-11-20T17:47:19.036594+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "California\u2019s coastal communities on alert as biggest waves in years hit state",
-      "timestamp": "2026-11-20T17:47:19.036594+00:00",
-      "format": "long"
     }
   ]
 }
