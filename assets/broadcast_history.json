@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-10T11:32:46.866291+00:00",
+  "updated_at": "2026-12-11T04:42:53.573782+00:00",
   "entries": [
+    {
+      "headline": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+      "timestamp": "2026-12-11T04:42:53.573782+00:00",
+      "format": "short"
+    },
     {
       "headline": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
       "timestamp": "2026-12-10T11:32:46.866291+00:00",
@@ -595,11 +600,6 @@
       "headline": "Riyadh\u2019s tallest skyscraper hit in Houthi strike on Saudi wealth fund HQ",
       "timestamp": "2026-11-21T06:27:45.588788+00:00",
       "format": "long"
-    },
-    {
-      "headline": "Trump threatens \u2018tremendous penalties\u2019 on US tech firms that build datacenters abroad",
-      "timestamp": "2026-11-20T23:51:15.481514+00:00",
-      "format": "short"
     }
   ]
 }
