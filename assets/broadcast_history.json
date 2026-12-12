@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-11T04:42:53.573782+00:00",
+  "updated_at": "2026-12-12T11:49:29.945089+00:00",
   "entries": [
+    {
+      "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "timestamp": "2026-12-12T11:49:29.945089+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Japan deploys long-range missiles near Russia amid rising tensions with Moscow",
+      "timestamp": "2026-12-12T11:49:29.945089+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Japan sets $410 billion defence plan as US presses allies for more",
+      "timestamp": "2026-12-12T11:49:29.945089+00:00",
+      "format": "long"
+    },
     {
       "headline": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
       "timestamp": "2026-12-11T04:42:53.573782+00:00",
@@ -583,21 +598,6 @@
     },
     {
       "headline": "Haiti strikes deal with El Salvador to build new prisons after minister visit",
-      "timestamp": "2026-11-21T06:27:45.588788+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Iran war live: Saudi",
-      "timestamp": "2026-11-21T06:27:45.588788+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Teenager allegedly organised arsons and kidnapping on Signal during Melbourne hospitality wars",
-      "timestamp": "2026-11-21T06:27:45.588788+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Riyadh\u2019s tallest skyscraper hit in Houthi strike on Saudi wealth fund HQ",
       "timestamp": "2026-11-21T06:27:45.588788+00:00",
       "format": "long"
     }
