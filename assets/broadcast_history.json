@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-14T08:43:45.434067+00:00",
+  "updated_at": "2026-12-15T06:26:42.282041+00:00",
   "entries": [
+    {
+      "headline": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "timestamp": "2026-12-15T06:26:42.282041+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+      "timestamp": "2026-12-15T06:26:42.282041+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+      "timestamp": "2026-12-15T06:26:42.282041+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "What to Expect From Trump and Xi\u2019s Next Meeting",
+      "timestamp": "2026-12-15T06:26:42.282041+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
+      "timestamp": "2026-12-15T06:26:42.282041+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+      "timestamp": "2026-12-15T06:26:42.282041+00:00",
+      "format": "long"
+    },
     {
       "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
       "timestamp": "2026-12-14T08:43:45.434067+00:00",
@@ -570,36 +600,6 @@
       "headline": "Russian Warship Explosion in Libya Destroys Corvette Merkury",
       "timestamp": "2026-11-22T17:00:11.445804+00:00",
       "format": "short"
-    },
-    {
-      "headline": "Saudi coalition and Houthis exchange threats to bomb key ports",
-      "timestamp": "2026-11-22T08:41:16.880727+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Taiwanese Comedian Targeted for Mocking Xi Jinping Is Drawing Sellout Crowds",
-      "timestamp": "2026-11-22T08:41:16.880727+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Police say man whose body lay undiscovered in Sydney bushland for 12 days was killed in suspected hit-and",
-      "timestamp": "2026-11-22T08:41:16.880727+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Russian cargo ship ablaze in Baltic Sea after drone strike, crew evacuates",
-      "timestamp": "2026-11-22T01:04:41.775191+00:00",
-      "format": "short"
-    },
-    {
-      "headline": "Could Iran reverse its stated policy of a civil-only nuclear programme?",
-      "timestamp": "2026-11-21T21:01:08.423306+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Zelensky says Crimean Bridge strikes 'fair response' as he meets UK's Streeting",
-      "timestamp": "2026-11-21T21:01:08.423306+00:00",
-      "format": "long"
     }
   ]
 }
