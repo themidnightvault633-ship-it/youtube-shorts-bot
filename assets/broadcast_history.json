@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-16T14:05:35.108750+00:00",
+  "updated_at": "2026-12-16T22:21:04.643762+00:00",
   "entries": [
+    {
+      "headline": "18 dead, dozens missing in Indian coal mine explosion after toxic gas warnings",
+      "timestamp": "2026-12-16T22:21:04.643762+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+      "timestamp": "2026-12-16T22:21:04.643762+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh",
+      "timestamp": "2026-12-16T22:21:04.643762+00:00",
+      "format": "long"
+    },
     {
       "headline": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
       "timestamp": "2026-12-16T14:05:35.108750+00:00",
@@ -585,21 +600,6 @@
       "headline": "Iranian president turns out office lights to urge citizens to save energy",
       "timestamp": "2026-11-23T03:01:15.841505+00:00",
       "format": "short"
-    },
-    {
-      "headline": "In Ukraine, the fight to keep winter outside begins with a broken window",
-      "timestamp": "2026-11-22T22:27:56.288490+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Eisenkot invites Netanyahu\u2019s party for \u2018marathon\u2019 Israeli coalition talks",
-      "timestamp": "2026-11-22T22:27:56.288490+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "NATO will defend every inch of Polish territory, Rutte says",
-      "timestamp": "2026-11-22T22:27:56.288490+00:00",
-      "format": "long"
     }
   ]
 }
