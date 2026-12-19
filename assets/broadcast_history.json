@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T00:21:26.275427+00:00",
+  "updated_at": "2026-12-19T05:43:55.270867+00:00",
   "entries": [
+    {
+      "headline": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "timestamp": "2026-12-19T05:43:55.270867+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+      "timestamp": "2026-12-19T05:43:55.270867+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "U.S. Adds Dozens of Companies to Trade Blacklist",
+      "timestamp": "2026-12-19T05:43:55.270867+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
+      "timestamp": "2026-12-19T05:43:55.270867+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Japan approves sweeping overhaul of its security policy",
+      "timestamp": "2026-12-19T05:43:55.270867+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?",
+      "timestamp": "2026-12-19T05:43:55.270867+00:00",
+      "format": "long"
+    },
     {
       "headline": "Ousted Netanyahu calls new protest following violent rally in Jerusalem",
       "timestamp": "2026-12-19T00:21:26.275427+00:00",
@@ -570,36 +600,6 @@
       "headline": "Cyberattack hits U.K. work and pensions department, some systems still offline",
       "timestamp": "2026-11-29T16:06:52.767502+00:00",
       "format": "short"
-    },
-    {
-      "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "timestamp": "2026-11-28T18:16:49.184928+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Israel unity government talks stall: What happens now?",
-      "timestamp": "2026-11-28T18:16:49.184928+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-      "timestamp": "2026-11-28T18:16:49.184928+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Trump backs Iraqi leader's efforts to assert more state authority",
-      "timestamp": "2026-11-28T18:16:49.184928+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "EU budget summit collapses as Spain braces for vote & UK unveils deal",
-      "timestamp": "2026-11-28T18:16:49.184928+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Plaque by Plaque, Russia Erases the Memory of the Gulag\u2019s Horrors",
-      "timestamp": "2026-11-28T18:16:49.184928+00:00",
-      "format": "long"
     }
   ]
 }
