@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-19T16:49:53.795074+00:00",
+  "updated_at": "2026-12-19T20:08:49.158294+00:00",
   "entries": [
+    {
+      "headline": "Three ships hit by drones off Romania\u2019s Black Sea coast",
+      "timestamp": "2026-12-19T20:08:49.158294+00:00",
+      "format": "short"
+    },
     {
       "headline": "Warby Parker\u2019s Next Big Bet: Smart Glasses",
       "timestamp": "2026-12-19T16:49:53.795074+00:00",
@@ -595,11 +600,6 @@
       "headline": "China & Taiwan Update, December 1, 2026",
       "timestamp": "2026-12-03T04:12:03.745601+00:00",
       "format": "short"
-    },
-    {
-      "headline": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-      "timestamp": "2026-12-02T04:13:40.715102+00:00",
-      "format": "long"
     }
   ]
 }
