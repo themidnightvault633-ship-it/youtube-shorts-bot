@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-18T21:07:08.738116+00:00",
+  "updated_at": "2026-12-19T00:21:26.275427+00:00",
   "entries": [
+    {
+      "headline": "Ousted Netanyahu calls new protest following violent rally in Jerusalem",
+      "timestamp": "2026-12-19T00:21:26.275427+00:00",
+      "format": "short"
+    },
     {
       "headline": "US lawmakers vote to ban Chinese vehicle sales until 2042",
       "timestamp": "2026-12-18T21:07:08.738116+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Plaque by Plaque, Russia Erases the Memory of the Gulag\u2019s Horrors",
-      "timestamp": "2026-11-28T18:16:49.184928+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "S&P cuts France outlook to negative",
       "timestamp": "2026-11-28T18:16:49.184928+00:00",
       "format": "long"
     }
