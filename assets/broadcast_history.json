@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-20T08:44:03.051942+00:00",
+  "updated_at": "2026-12-20T15:09:39.958260+00:00",
   "entries": [
+    {
+      "headline": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+      "timestamp": "2026-12-20T15:09:39.958260+00:00",
+      "format": "short"
+    },
     {
       "headline": "China\u2019s Wang Warns Against Unchecked AI Development, Competition",
       "timestamp": "2026-12-20T08:44:03.051942+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "US F-16 aircraft downed near Hormuz: What happened and how?",
-      "timestamp": "2026-12-05T13:15:02.907580+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Stopping war in Trump\u2019s age of hard power | Episode 3",
       "timestamp": "2026-12-05T13:15:02.907580+00:00",
       "format": "long"
     }
