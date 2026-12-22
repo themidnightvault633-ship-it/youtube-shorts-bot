@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-22T07:55:27.793735+00:00",
+  "updated_at": "2026-12-22T15:41:05.358731+00:00",
   "entries": [
+    {
+      "headline": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "timestamp": "2026-12-22T15:41:05.358731+00:00",
+      "format": "short"
+    },
     {
       "headline": "Lebanon arrests 9 former security officials as an indictment is unsealed in 2020 Beirut port blast",
       "timestamp": "2026-12-22T07:55:27.793735+00:00",
@@ -595,11 +600,6 @@
       "headline": "More than 100 states pledge to uphold rules of war at Jordan conference",
       "timestamp": "2026-12-08T00:44:08.032938+00:00",
       "format": "short"
-    },
-    {
-      "headline": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-      "timestamp": "2026-12-07T11:26:33.510073+00:00",
-      "format": "long"
     }
   ]
 }
