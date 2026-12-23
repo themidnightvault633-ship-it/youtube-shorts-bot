@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-22T21:20:33.768164+00:00",
+  "updated_at": "2026-12-23T01:38:04.377661+00:00",
   "entries": [
+    {
+      "headline": "Eisenkot arrives at Mar-a",
+      "timestamp": "2026-12-23T01:38:04.377661+00:00",
+      "format": "short"
+    },
     {
       "headline": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
       "timestamp": "2026-12-22T21:20:33.768164+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "timestamp": "2026-12-08T11:49:10.960434+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "A New Israeli Government?",
       "timestamp": "2026-12-08T11:49:10.960434+00:00",
       "format": "long"
     }
