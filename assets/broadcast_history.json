@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-23T01:38:04.377661+00:00",
+  "updated_at": "2026-12-23T08:35:06.551842+00:00",
   "entries": [
+    {
+      "headline": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
+      "timestamp": "2026-12-23T08:35:06.551842+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "U.S. deportees say they're stranded in dangerous African capital: \"We feel hopeless\"",
+      "timestamp": "2026-12-23T08:35:06.551842+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Ukraine: IMF approves $1.6 billion fund, warns debt remains 'unsustainable'",
+      "timestamp": "2026-12-23T08:35:06.551842+00:00",
+      "format": "long"
+    },
     {
       "headline": "Eisenkot arrives at Mar-a",
       "timestamp": "2026-12-23T01:38:04.377661+00:00",
@@ -585,21 +600,6 @@
       "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
       "timestamp": "2026-12-08T23:21:26.454532+00:00",
       "format": "short"
-    },
-    {
-      "headline": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-      "timestamp": "2026-12-08T11:49:10.960434+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "U.S. State Department payment system hacked, shut down: NBC",
-      "timestamp": "2026-12-08T11:49:10.960434+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "timestamp": "2026-12-08T11:49:10.960434+00:00",
-      "format": "long"
     }
   ]
 }
