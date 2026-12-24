@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-24T15:55:04.715297+00:00",
+  "updated_at": "2026-12-24T21:13:07.856294+00:00",
   "entries": [
+    {
+      "headline": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it",
+      "timestamp": "2026-12-24T21:13:07.856294+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Diesel Prices Dip Below $5 for First Time in Months",
+      "timestamp": "2026-12-24T21:13:07.856294+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Iranians killed in Iraq were Revolutionary Guards: report",
+      "timestamp": "2026-12-24T21:13:07.856294+00:00",
+      "format": "long"
+    },
     {
       "headline": "What\u2019s an FP-7, Ukraine\u2019s first locally produced ballistic missile?",
       "timestamp": "2026-12-24T15:55:04.715297+00:00",
@@ -584,21 +599,6 @@
     {
       "headline": "Japan sets $410 billion defence plan as US presses allies for more",
       "timestamp": "2026-12-12T11:49:29.945089+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
-      "timestamp": "2026-12-11T04:42:53.573782+00:00",
-      "format": "short"
-    },
-    {
-      "headline": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-      "timestamp": "2026-12-10T11:32:46.866291+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Supreme Court wrestles with Trump\u2019s 3rd-country deportations",
-      "timestamp": "2026-12-10T11:32:46.866291+00:00",
       "format": "long"
     }
   ]
