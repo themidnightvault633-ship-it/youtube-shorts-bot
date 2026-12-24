@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-24T08:32:40.953635+00:00",
+  "updated_at": "2026-12-24T15:55:04.715297+00:00",
   "entries": [
+    {
+      "headline": "What\u2019s an FP-7, Ukraine\u2019s first locally produced ballistic missile?",
+      "timestamp": "2026-12-24T15:55:04.715297+00:00",
+      "format": "short"
+    },
     {
       "headline": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
       "timestamp": "2026-12-24T08:32:40.953635+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Supreme Court wrestles with Trump\u2019s 3rd-country deportations",
-      "timestamp": "2026-12-10T11:32:46.866291+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Behind World War II\u2019s Big Code-Breaking Secret, Hidden Polish Hands",
       "timestamp": "2026-12-10T11:32:46.866291+00:00",
       "format": "long"
     }
