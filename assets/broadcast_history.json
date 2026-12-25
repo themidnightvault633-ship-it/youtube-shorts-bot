@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-24T21:13:07.856294+00:00",
+  "updated_at": "2026-12-25T08:48:21.659096+00:00",
   "entries": [
+    {
+      "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+      "timestamp": "2026-12-25T08:48:21.659096+00:00",
+      "format": "short"
+    },
     {
       "headline": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it",
       "timestamp": "2026-12-24T21:13:07.856294+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Japan deploys long-range missiles near Russia amid rising tensions with Moscow",
-      "timestamp": "2026-12-12T11:49:29.945089+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Japan sets $410 billion defence plan as US presses allies for more",
       "timestamp": "2026-12-12T11:49:29.945089+00:00",
       "format": "long"
     }
