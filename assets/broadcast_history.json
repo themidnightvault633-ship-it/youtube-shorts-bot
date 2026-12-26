@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-26T19:44:11.536826+00:00",
+  "updated_at": "2026-12-26T23:29:28.264456+00:00",
   "entries": [
+    {
+      "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "timestamp": "2026-12-26T23:29:28.264456+00:00",
+      "format": "short"
+    },
     {
       "headline": "What \u2018Mr. Irrelevant\u2019 Reveals About David Ellison, Hollywood\u2019s New King",
       "timestamp": "2026-12-26T19:44:11.536826+00:00",
@@ -595,11 +600,6 @@
       "headline": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
       "timestamp": "2026-12-17T09:29:47.351117+00:00",
       "format": "long"
-    },
-    {
-      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "timestamp": "2026-12-17T02:43:34.467805+00:00",
-      "format": "short"
     }
   ]
 }
