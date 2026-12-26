@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-26T08:27:38.626404+00:00",
+  "updated_at": "2026-12-26T15:09:47.923174+00:00",
   "entries": [
+    {
+      "headline": "Ebola death toll surpasses 7,000 in DR Congo",
+      "timestamp": "2026-12-26T15:09:47.923174+00:00",
+      "format": "short"
+    },
     {
       "headline": "King Charles Warns of A.I. Dangers in Christmas Address",
       "timestamp": "2026-12-26T08:27:38.626404+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "What to Expect From Trump and Xi\u2019s Next Meeting",
-      "timestamp": "2026-12-15T06:26:42.282041+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
       "timestamp": "2026-12-15T06:26:42.282041+00:00",
       "format": "long"
     }
