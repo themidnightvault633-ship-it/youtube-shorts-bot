@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-26T23:29:28.264456+00:00",
+  "updated_at": "2026-12-27T02:49:52.115921+00:00",
   "entries": [
+    {
+      "headline": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "timestamp": "2026-12-27T02:49:52.115921+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Could Sudan\u2019s eastern front trigger a wider regional conflict?",
+      "timestamp": "2026-12-27T02:49:52.115921+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
+      "timestamp": "2026-12-27T02:49:52.115921+00:00",
+      "format": "long"
+    },
     {
       "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
       "timestamp": "2026-12-26T23:29:28.264456+00:00",
@@ -585,21 +600,6 @@
       "headline": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
       "timestamp": "2026-12-17T16:00:21.995296+00:00",
       "format": "short"
-    },
-    {
-      "headline": "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-      "timestamp": "2026-12-17T09:29:47.351117+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Belgium, Canada join western missile shield project as Putin looms",
-      "timestamp": "2026-12-17T09:29:47.351117+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
-      "timestamp": "2026-12-17T09:29:47.351117+00:00",
-      "format": "long"
     }
   ]
 }
