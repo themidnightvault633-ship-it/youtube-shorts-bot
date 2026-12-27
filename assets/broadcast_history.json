@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-27T02:49:52.115921+00:00",
+  "updated_at": "2026-12-27T16:54:34.126333+00:00",
   "entries": [
+    {
+      "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "timestamp": "2026-12-27T16:54:34.126333+00:00",
+      "format": "short"
+    },
     {
       "headline": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
       "timestamp": "2026-12-27T02:49:52.115921+00:00",
@@ -595,11 +600,6 @@
       "headline": "Europe Tries to Talk Putin Back From the Brink Amid Fears of a NATO Strike Within Weeks",
       "timestamp": "2026-12-17T20:36:56.839993+00:00",
       "format": "long"
-    },
-    {
-      "headline": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-      "timestamp": "2026-12-17T16:00:21.995296+00:00",
-      "format": "short"
     }
   ]
 }
