@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-28T01:34:12.795214+00:00",
+  "updated_at": "2026-12-28T09:32:20.310296+00:00",
   "entries": [
+    {
+      "headline": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
+      "timestamp": "2026-12-28T09:32:20.310296+00:00",
+      "format": "short"
+    },
     {
       "headline": "Gaza\u2019s displaced children share their wishes for 2027",
       "timestamp": "2026-12-28T01:34:12.795214+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Shaires CEO says AI could create a $100 trillion company within five years",
-      "timestamp": "2026-12-17T20:36:56.839993+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "How the Ebola Response Collapsed in This Congolese Town",
       "timestamp": "2026-12-17T20:36:56.839993+00:00",
       "format": "long"
     }
