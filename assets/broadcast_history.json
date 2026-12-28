@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-28T09:32:20.310296+00:00",
+  "updated_at": "2026-12-28T20:50:19.603961+00:00",
   "entries": [
+    {
+      "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "timestamp": "2026-12-28T20:50:19.603961+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Strikes on Cuba Highlight Latin America\u2019s Split Over U.S. Policy",
+      "timestamp": "2026-12-28T20:50:19.603961+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "timestamp": "2026-12-28T20:50:19.603961+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+      "timestamp": "2026-12-28T20:50:19.603961+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "'Godfather of AI' says he would do the same thing he did in the 1980s when he pioneered artificial neural networks\u2014but shares his only regret",
+      "timestamp": "2026-12-28T20:50:19.603961+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Unclear if Cuba\u2019s Drone Program Could Threaten U.S., Experts Say",
+      "timestamp": "2026-12-28T20:50:19.603961+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Ukraine's military helped overthrow Syria's Assad, NYT reports",
+      "timestamp": "2026-12-28T20:50:19.603961+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Taiwan Rejects Trump\u2019s Claim that Island is Part of China",
+      "timestamp": "2026-12-28T20:50:19.603961+00:00",
+      "format": "long"
+    },
     {
       "headline": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
       "timestamp": "2026-12-28T09:32:20.310296+00:00",
@@ -560,46 +600,6 @@
       "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan\u2019s weather agency says",
       "timestamp": "2026-12-18T16:45:09.912810+00:00",
       "format": "short"
-    },
-    {
-      "headline": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died",
-      "timestamp": "2026-12-18T11:02:44.727693+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "EU pledges \u20ac60 million to Serbia after deadly factory disaster",
-      "timestamp": "2026-12-18T11:02:44.727693+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Canada\u2019s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-      "timestamp": "2026-12-18T11:02:44.727693+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Europe is speed-building an alternative to US-made Patriot batteries. Here\u2019s why",
-      "timestamp": "2026-12-17T23:51:15.673466+00:00",
-      "format": "short"
-    },
-    {
-      "headline": "States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019",
-      "timestamp": "2026-12-17T20:36:56.839993+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Kremlin Polls Russians on Nuclear Weapons Use in Ukraine",
-      "timestamp": "2026-12-17T20:36:56.839993+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Oil tanker sunk, four crew missing after attack off Djibouti",
-      "timestamp": "2026-12-17T20:36:56.839993+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Shaires CEO says AI could create a $100 trillion company within five years",
-      "timestamp": "2026-12-17T20:36:56.839993+00:00",
-      "format": "long"
     }
   ]
 }
