@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-28T20:50:19.603961+00:00",
+  "updated_at": "2026-12-29T03:33:03.483250+00:00",
   "entries": [
+    {
+      "headline": "Putin admits Russian missile crossed into Finland last week, says it was an \u2018unintentional\u2019 incident",
+      "timestamp": "2026-12-29T03:33:03.483250+00:00",
+      "format": "short"
+    },
     {
       "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
       "timestamp": "2026-12-28T20:50:19.603961+00:00",
@@ -595,11 +600,6 @@
       "headline": "Girl wearing \u2018Hope\u2019 t-shirt among 15 killed after dinghy hits rocks near migrant hub Lampedusa",
       "timestamp": "2026-12-18T21:07:08.738116+00:00",
       "format": "long"
-    },
-    {
-      "headline": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan\u2019s weather agency says",
-      "timestamp": "2026-12-18T16:45:09.912810+00:00",
-      "format": "short"
     }
   ]
 }
