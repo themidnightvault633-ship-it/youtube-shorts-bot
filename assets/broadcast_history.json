@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-29T12:10:59.105109+00:00",
+  "updated_at": "2026-12-29T20:19:30.832822+00:00",
   "entries": [
+    {
+      "headline": "Here\u2019s the latest.",
+      "timestamp": "2026-12-29T20:19:30.832822+00:00",
+      "format": "short"
+    },
     {
       "headline": "Gaza tents flooded as officials warn storm poses \u2018extreme danger\u2019",
       "timestamp": "2026-12-29T12:10:59.105109+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Ukraine is given a choice between surrender and death",
-      "timestamp": "2026-12-18T21:07:08.738116+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Protesters rally outside Israeli Embassy in Kathmandu",
       "timestamp": "2026-12-18T21:07:08.738116+00:00",
       "format": "long"
     }
