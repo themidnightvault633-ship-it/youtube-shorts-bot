@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-30T01:31:43.382311+00:00",
+  "updated_at": "2026-12-30T08:30:32.493970+00:00",
   "entries": [
+    {
+      "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "timestamp": "2026-12-30T08:30:32.493970+00:00",
+      "format": "short"
+    },
     {
       "headline": "How To Stop the Lawless Warmonger - Robert Reich | Substack",
       "timestamp": "2026-12-30T01:31:43.382311+00:00",
@@ -595,11 +600,6 @@
       "headline": "Ousted Netanyahu calls new protest following violent rally in Jerusalem",
       "timestamp": "2026-12-19T00:21:26.275427+00:00",
       "format": "short"
-    },
-    {
-      "headline": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "timestamp": "2026-12-18T21:07:08.738116+00:00",
-      "format": "long"
     }
   ]
 }
