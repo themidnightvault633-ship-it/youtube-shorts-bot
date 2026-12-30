@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-30T16:33:15.440291+00:00",
+  "updated_at": "2026-12-30T22:24:06.354712+00:00",
   "entries": [
+    {
+      "headline": "New Ukraine peace talks possible in January, Kremlin says",
+      "timestamp": "2026-12-30T22:24:06.354712+00:00",
+      "format": "short"
+    },
     {
       "headline": "Flydubai co-pilot faces trial after attacking captain with axe in 9/11-style suicide plot",
       "timestamp": "2026-12-30T16:33:15.440291+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "U.S. Adds Dozens of Companies to Trade Blacklist",
-      "timestamp": "2026-12-19T05:43:55.270867+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
       "timestamp": "2026-12-19T05:43:55.270867+00:00",
       "format": "long"
     }
