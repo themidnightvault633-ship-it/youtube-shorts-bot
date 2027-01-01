@@ -1,6 +1,11 @@
 {
-  "updated_at": "2027-01-01T07:32:33.582197+00:00",
+  "updated_at": "2027-01-01T16:00:08.956881+00:00",
   "entries": [
+    {
+      "headline": "Iran to host meeting with five regional countries: Why it matters",
+      "timestamp": "2027-01-01T16:00:08.956881+00:00",
+      "format": "short"
+    },
     {
       "headline": "Wall Street's last test of 2026",
       "timestamp": "2027-01-01T07:32:33.582197+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Thousands Demonstrate Against Eisenkot\u2019s Government in Israel",
-      "timestamp": "2026-12-20T08:44:03.051942+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Dozens injured as Israel anti",
       "timestamp": "2026-12-20T08:44:03.051942+00:00",
       "format": "long"
     }
