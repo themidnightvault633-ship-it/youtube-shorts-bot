@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-31T18:39:32.637932+00:00",
+  "updated_at": "2027-01-01T00:08:23.859023+00:00",
   "entries": [
+    {
+      "headline": "Trump hikes Canada auto tariffs to 35%",
+      "timestamp": "2027-01-01T00:08:23.859023+00:00",
+      "format": "short"
+    },
     {
       "headline": "Trump signs legislation to ban Chinese cars through at least 2042",
       "timestamp": "2026-12-31T18:39:32.637932+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-      "timestamp": "2026-12-19T23:25:04.475149+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Liverpool edge Tottenham Hotspur 2",
       "timestamp": "2026-12-19T23:25:04.475149+00:00",
       "format": "long"
     }
