@@ -1,6 +1,36 @@
 {
-  "updated_at": "2027-01-01T00:08:23.859023+00:00",
+  "updated_at": "2027-01-01T07:32:33.582197+00:00",
   "entries": [
+    {
+      "headline": "Wall Street's last test of 2026",
+      "timestamp": "2027-01-01T07:32:33.582197+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "timestamp": "2027-01-01T07:32:33.582197+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Natalie Harp Spotted Huddled With Trump on Florida Break",
+      "timestamp": "2027-01-01T07:32:33.582197+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Trump triggers Cold War-era anti",
+      "timestamp": "2027-01-01T07:32:33.582197+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "timestamp": "2027-01-01T07:32:33.582197+00:00",
+      "format": "long"
+    },
+    {
+      "headline": "Cuban drones could reach Mar-a-Lago, Trump says",
+      "timestamp": "2027-01-01T07:32:33.582197+00:00",
+      "format": "long"
+    },
     {
       "headline": "Trump hikes Canada auto tariffs to 35%",
       "timestamp": "2027-01-01T00:08:23.859023+00:00",
@@ -569,36 +599,6 @@
     {
       "headline": "Dozens injured as Israel anti",
       "timestamp": "2026-12-20T08:44:03.051942+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Fed Vote on Bank Rules Shows Trump\u2019s Influence",
-      "timestamp": "2026-12-20T08:44:03.051942+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Ottawa applauds EU decision to ban athletes from representing Russia",
-      "timestamp": "2026-12-20T02:14:05.887279+00:00",
-      "format": "short"
-    },
-    {
-      "headline": "Cantor Fitzgerald Gets Defensive on Ties to Howard Lutnick",
-      "timestamp": "2026-12-19T23:25:04.475149+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Cuba\u2019s leader warns of \u2018hell on earth\u2019 if attacked as tensions with US rise",
-      "timestamp": "2026-12-19T23:25:04.475149+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Three survivors rescued after US boat strike in Pacific",
-      "timestamp": "2026-12-19T23:25:04.475149+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-      "timestamp": "2026-12-19T23:25:04.475149+00:00",
       "format": "long"
     }
   ]
