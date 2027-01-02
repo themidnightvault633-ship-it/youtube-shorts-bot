@@ -1,6 +1,11 @@
 {
-  "updated_at": "2027-01-01T22:10:55.808045+00:00",
+  "updated_at": "2027-01-02T02:51:23.712704+00:00",
   "entries": [
+    {
+      "headline": "Explosions reported in Tel Aviv and Jerusalem",
+      "timestamp": "2027-01-02T02:51:23.712704+00:00",
+      "format": "short"
+    },
     {
       "headline": "Here\u2019s where things stand as US-Iran tensions rise again",
       "timestamp": "2027-01-01T22:10:55.808045+00:00",
@@ -595,11 +600,6 @@
       "headline": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
       "timestamp": "2026-12-20T15:09:39.958260+00:00",
       "format": "short"
-    },
-    {
-      "headline": "China\u2019s Wang Warns Against Unchecked AI Development, Competition",
-      "timestamp": "2026-12-20T08:44:03.051942+00:00",
-      "format": "long"
     }
   ]
 }
