@@ -1,6 +1,11 @@
 {
-  "updated_at": "2027-01-02T10:03:44.208437+00:00",
+  "updated_at": "2027-01-02T17:01:48.380852+00:00",
   "entries": [
+    {
+      "headline": "Flight cancellations explained: Refunds, rebooking and rescue flights",
+      "timestamp": "2027-01-02T17:01:48.380852+00:00",
+      "format": "short"
+    },
     {
       "headline": "Explosions rock Baghdad\u2019s Green Zone after strikes on PMF headquarters",
       "timestamp": "2027-01-02T10:03:44.208437+00:00",
@@ -593,11 +598,6 @@
     },
     {
       "headline": "Fourth baby dies from severe cold in Gaza",
-      "timestamp": "2026-12-20T19:37:38.650793+00:00",
-      "format": "long"
-    },
-    {
-      "headline": "Shipowners look to Indian ports for safety as Iran steps up attacks",
       "timestamp": "2026-12-20T19:37:38.650793+00:00",
       "format": "long"
     }
